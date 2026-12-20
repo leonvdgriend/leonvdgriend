@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi there! 👋 I'm Leon
 
-<!--
-**leonvdgriend/leonvdgriend** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an aspiring C# and .NET developer
+from the Netherlands.
 
-Here are some ideas to get you started:
+## 👨‍💻 About Me
+- 🌱 Currently learning C# and .NET
+- 💻 Using Visual Studio Code
+- 📚 Learning programming step by step
+- 🎯 Building practical projects to improve my skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technologies
+- C#
+- .NET
+- PowerShell
+- Git & GitHub
+
+## 🚀 My Projects
+I'm currently working on my first C# projects.
+
+Stay tuned!
